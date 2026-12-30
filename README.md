@@ -3,7 +3,7 @@
     <td width="60%" style="border: none;">
       <h1>Rafaela Barreiros 👩🏽‍💻</h1>
       <p>
-        <b>Data Scientist | Machine Learning Engineer | MLOps</b><br>
+        <b>Ciência de Dados | ML & MLOps</b><br>
         <i>Construindo soluções inteligentes de ponta a ponta.</i>
       </p>
       <p>
@@ -29,19 +29,17 @@
 - Graduanda em **Ciência de Dados** (Biopark Edu), aliando rigor acadêmico com as melhores práticas de mercado.
 - **Engenharia MLOps:** Experiência prática com versionamento de dados e modelos (DVC, MLflow), conteinerização (Docker) e deploy de APIs (FastAPI, BentoML).
 -  **Visão Computacional & Deep Learning:** Desenvolvimento de pipelines para a área oncológica (CMMD/CBIS-DDSM utilizando *Vision Transformers* e *U-Net*) e para o agronegócio (VISIAGRO - aplicação apresentada em congresso).
--  **Visão Global:** Nivelamento avançado em Francês (B2 / NCLC 7) voltado à expansão e mobilidade profissional internacional.
-
 <br>
 
 ## Projetos em Destaque
 
 | Projeto | Descrição | Stack Principal |
 | :--- | :--- | :--- |
-| **[Classificador Oncológico CV](https://github.com/Deteccao-de-cancer-de-mama-Grupo-02)** | Pipeline de Deep Learning para segmentação e classificação de lesões de câncer de mama em imagens médicas. | `PyTorch` `U-Net` `ViT` |
-| **[VISIAGRO](https://github.com/projeto-integrador-3-semestre)** | Sistema de Visão Computacional aplicado ao agronegócio para detecção automatizada de pragas na cultura da soja. | `OpenCV` `Python` `YOLO` |
+| **[Classificador Oncológico CV](https://github.com/Deteccao-de-cancer-de-mama-Grupo-02/classificacao-mamografias-xai)** | Pipeline de Deep Learning para segmentação e classificação de lesões de câncer de mama em imagens médicas. | `PyTorch` `U-Net` `ViT` |
+| **[VISIAGRO](https://github.com/projeto-integrador-3-semestre/Visiagro)** | Sistema de Visão Computacional aplicado ao agronegócio para detecção automatizada de pragas na cultura da soja. | `OpenCV` `Python` `YOLO` |
 | **[MLOps: Qualidade da Água](https://github.com/Rafaela091/mlops-qualidade-agua)** | Esteira completa de MLOps para predição de potabilidade da água, incluindo versionamento de dados, tracking de experimentos e deploy de modelo. | `MLflow` `DVC` `FastAPI` |
 
-*(Dica: Substitua o caractere `#` na tabela acima pelos links reais dos seus outros dois repositórios para que os recrutadores possam clicar e acessar seus códigos diretamente).*
+
 
 <br>
 
