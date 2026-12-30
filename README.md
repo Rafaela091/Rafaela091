@@ -11,9 +11,8 @@
       </p>
       <p>
         <b> Conecte-se comigo:</b><br>
-        <a href="mailto:rafaelaeduardadeoliveira951@gmail.com
-@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-        <a href="https://www.linkedin.com/Rafaela091/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+        <a href="mailto:rafaelaeduardadeoliveira951@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+        <a href="https://www.linkedin.com/in/rafaela-barreiros"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
       </p>
     </td>
     <td width="40%" align="center" style="border: none;">
